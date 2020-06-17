@@ -64,5 +64,9 @@ So we will return Math.max(left(4), right(4))+1 = 0
 Make level =0 and add for at the 0 position of list. Similarly for node 5, You would have level = 0 . When you move up, left(2)=0 , right(2)=0 
 So level(2) = Math.max(left(2),right(2))+1 = 1
 
+Pictorial representation of the solution
+
+![Pictorial representation of paths](![LeetCode366](https://user-images.githubusercontent.com/17762040/84956617-7e40bc00-b0f1-11ea-86d2-3e3c51bfac1f.png))
+
 
 
