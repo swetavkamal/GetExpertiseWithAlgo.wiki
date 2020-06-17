@@ -1,7 +1,8 @@
-# Welcome to the GetExpertiseWithAlgo wiki!
+# Learning Depth First search  
 
+[Explanation]
+(https://github.com/swetavkamal/GetExpertiseWithAlgo/blob/master/DepthFirstSearchQ/MediumLC366)# 
 
-Learning Depth First search  
 
 ## Medium Level Questions 
 
