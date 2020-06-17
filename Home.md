@@ -66,7 +66,7 @@ So level(2) = Math.max(left(2),right(2))+1 = 1
 
 Pictorial representation of the solution
 
-![Pictorial representation of paths](![LeetCode366](https://user-images.githubusercontent.com/17762040/84956617-7e40bc00-b0f1-11ea-86d2-3e3c51bfac1f.png))
+![LeetCode366](https://user-images.githubusercontent.com/17762040/84956942-19d22c80-b0f2-11ea-84f8-59fa9bbd93a3.png)
 
 
 
