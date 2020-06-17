@@ -1,7 +1,7 @@
 # Learning Depth First search  
 
 [Explanation]
-(https://github.com/swetavkamal/GetExpertiseWithAlgo/blob/master/DepthFirstSearchQ/MediumLC366)# 
+https://github.com/swetavkamal/GetExpertiseWithAlgo/blob/master/DepthFirstSearchQ/MediumLC366# 
 
 
 ## Medium Level Questions 
