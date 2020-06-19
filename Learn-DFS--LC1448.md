@@ -4,11 +4,13 @@ Given a binary tree root, a node X in the tree is named good if in the path from
 
 Return the number of good nodes in the binary tree.
 
-    3
-   / \
-  1   4
- /   / \
-3   1  5
+        3
+       / \
+      1   4
+     /   / \
+    3   1   5
+
+
 
 Input: root = [3,1,4,3,null,1,5]
 Output: 4
@@ -21,8 +23,8 @@ Node 3 -> (3,1,3) is the maximum value in the path.
 
 Explanation 
 
-We will start with the root node and pass to helper function (root and it's val as Max Value) : dfs(3, 3)
-If (root current val > max val) increase count by 1
+  We will start with the root node and pass to helper function (root and it's val as Max Value) : dfs(3, 3)
+  If (root current val > max val) increase count by 1
 and if its left node is not null  call it's left node . Only thing to check is, if it's left val is greater than current max then max current value as left value max
 Similarly for the right Node ..
 
