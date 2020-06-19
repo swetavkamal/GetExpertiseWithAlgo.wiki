@@ -38,3 +38,7 @@ fn(null, 3) == return
 then go to right child of 3 which is 4 
 since root.val >max count so max count =4 and call
 fn( 3, 4) == root val is less than max
+
+Diagrammatic representation : 
+![Pictorial representation of solution]
+(![LeetCode1448](https://user-images.githubusercontent.com/17762040/85178694-0e5c3e00-b277-11ea-83af-d24dcd79908a.png))
